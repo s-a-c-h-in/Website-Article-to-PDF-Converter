@@ -1,0 +1,8 @@
+# HTTP requests to fetch webpage HTML
+requests>=2.31.0
+
+# HTML parsing and text extraction
+beautifulsoup4>=4.12.2
+
+# PDF generation library
+fpdf>=1.7.2
