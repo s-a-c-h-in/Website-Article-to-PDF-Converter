@@ -138,15 +138,15 @@ This ensures **no Unicode characters slip through** when writing to PDF.
 
 #  **How It Works Internally**
 
-### ✔ `HTMLPreprocessor` fetches and cleans HTML
+###  `HTMLPreprocessor` fetches and cleans HTML
 
-### ✔ BeautifulSoup extracts readable `<p>` text
+###  BeautifulSoup extracts readable `<p>` text
 
-### ✔ Regex normalizes whitespace
+###  Regex normalizes whitespace
 
-### ✔ Unicode characters replaced for FPDF
+###  Unicode characters replaced for FPDF
 
-### ✔ Text is printed into PDF with border and title
+###  Text is printed into PDF with border and title
 
 ---
 
