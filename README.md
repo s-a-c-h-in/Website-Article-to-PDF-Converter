@@ -1,5 +1,5 @@
 
-# 📄 **Website Article to PDF Converter**
+#  **Website Article to PDF Converter**
 
 A Python tool that fetches a webpage, cleans the HTML, extracts readable text, and automatically generates a clean PDF with border and title layout.
 
@@ -40,7 +40,7 @@ pip install fpdf bs4 requests
 
 # 📁 **Important: Install HTMLPreprocessor**
 
-You must **download the `html_preprocessor.py` file** from this same repository and place it in the same folder as your script.
+You must **download the `html_preprocessor.py` file** from this profile and repository named (HTML-PRASER) and place it in the same folder as your script.
 
 Then import it like:
 
@@ -136,7 +136,7 @@ This ensures **no Unicode characters slip through** when writing to PDF.
 
 ---
 
-# 🔧 **How It Works Internally**
+#  **How It Works Internally**
 
 ### ✔ `HTMLPreprocessor` fetches and cleans HTML
 
